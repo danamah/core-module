@@ -1,0 +1,1 @@
+This is a big file. Streams read it in small chunks instead of loading it all at once.
